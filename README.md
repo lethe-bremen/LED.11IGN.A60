@@ -219,6 +219,10 @@ Das ist endgültig. Vorher sicherstellen, dass die Originaldateien noch lokal li
 Fertiges Bild im Handy-Hochformat: **`assets/qr-poster.png`** (1080 × 1920).
 Erzeugt von `tools/make-qr-poster.py`.
 
+Nur der Code ohne Poster: **`assets/qr-code.png`** (984 × 984 px, schwarz auf weiß, mit Ruhezone)
+und **`assets/qr-code.svg`** (Vektor, für Druck und Roll-up verlustfrei skalierbar), erzeugt von
+`tools/make-qr-code.py`. Beim Einsetzen die weiße Ruhezone um den Code nicht abschneiden.
+
 Der QR-Code zeigt auf https://lethe-bremen.github.io/LED.11IGN.A60/ — die URL ändert sich nicht,
 solange Organisation und Repo-Name gleich bleiben. Inhalte lassen sich also beliebig nachpflegen,
 ohne einen gedruckten QR-Code zu entwerten. **Wird das Repo umbenannt oder verschoben, ist die
@@ -252,7 +256,8 @@ Fallstricke beim Mailversand stehen in **[EMAIL.md](EMAIL.md)**.
 python tools/make-email-banner.py
 ```
 
-Wichtig bei beiden Skripten: Ändert sich die Adresse der Seite, muss oben die
+Wichtig bei allen drei Skripten (`make-qr-poster.py`, `make-qr-code.py`,
+`make-email-banner.py`): Ändert sich die Adresse der Seite, muss oben die
 Konstante `URL` angepasst und die Grafik neu erzeugt werden — sonst zeigt der
 QR-Code weiter auf die alte Adresse.
 
