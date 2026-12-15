@@ -35,8 +35,8 @@
           "desc": "The same drawing as a CAD file for further processing."
         },
         {
-          "pattern": "LED.11IGN.A60.MTX.{v}.xlsm",
-          "desc": "Configuration matrix V{v}. Excel file with macros – enable content when opening."
+          "pattern": "LED.11IGN.A60.MTX.{v}.xlsx",
+          "desc": "Configuration matrix V{v}. Excel file."
         },
         {
           "pattern": "LED.STS.A60.ConPlan.{v}.pdf",
