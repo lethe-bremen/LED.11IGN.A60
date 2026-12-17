@@ -26,6 +26,7 @@ tools/build.py               Der Bau: Ordner -> fertige Seite (_site/, nicht im 
 tools/make-*.py              Skripte für Poster, Banner und Icon
 requirements.txt             Python-Pakete für den Bau (pillow, pypdf)
 EMAIL.md                     Vorlagen und Hinweise für den Mailversand
+_intern/                     Nur lokal: Logo-Originale, Schriftverkehr. Wird nie hochgeladen
 ```
 
 ## Was noch ausgefüllt werden muss
@@ -211,8 +212,9 @@ gh repo edit lethe-bremen/LED.11IGN.A60 --visibility private --accept-visibility
 gh repo delete lethe-bremen/LED.11IGN.A60 --yes
 ```
 
-Das ist endgültig. Vorher sicherstellen, dass die Originaldateien noch lokal liegen
-(hier: `C:\Users\a.kruse\Desktop\CLAUDE.WORKFILE\Messedownload`).
+Das ist endgültig. Die Dokumente liegen lokal nur noch in diesem Ordner
+(`C:\Users\a.kruse\Desktop\CLAUDE.WORKFILE\LED.11IGN.A60`). Vorher mit `git pull` abgleichen,
+damit auch die im Browser hochgeladenen Dateien lokal vorhanden sind, und den Ordner nicht löschen.
 
 ## QR-Code
 
